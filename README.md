@@ -1,4 +1,4 @@
-# [Seu Nome]
+# Luiz Carlos Batista
 
 Olá, meu nome é Luiz Carlos, sou desenvolvedor Back-end e estudante de **Engenharia de Software**. Não me interesso apenas por código que funciona na teoria — gosto de construir soluções práticas, escaláveis e que resolvem problemas reais.
 
